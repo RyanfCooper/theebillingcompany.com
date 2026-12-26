@@ -1,8 +1,12 @@
 # The eBilling Company
 
-> The eBilling Company builds The eBilling System, an intelligent eBilling and
-> matter spend management system for in-house legal departments, with a
-> collaboration portal for outside counsel.
+> The eBilling Company builds The eBilling System, an in-house legal operations
+> platform for legal spend management, e-billing (ebilling), and matter
+> management, with a collaboration portal for outside counsel.
+
+Topics: e-billing, ebilling, legal spend management, matter management, outside
+counsel collaboration, LEDES invoice auditing, accruals, and accounts payable
+(AP) exports. Contact: hello@theebillingcompany.com.
 
 ## Positioning
 
@@ -23,9 +27,10 @@ replace legacy enterprise legal management (ELM) and e-billing tools.
   budgets, accruals, invoice submission, and post-matter firm scorecards. Search
   and paging cover the complete authorized directories, with current rate dates
   and submission-batch counts.
-- Legal e-billing: LEDES, PDF, and manual intake; duplicate and guideline
-  validation; line adjustments; threshold-based escalation; shadow and credit
-  invoice types; and correction history.
+- Legal e-billing: LEDES (1998B, 1998BI, XML 2.0/2.1), PDF, and manual intake;
+  rate-card, budget, duplicate, and guideline validation; AI review that flags
+  anomalies and proposes line-item adjustments a person approves; threshold-based
+  escalation; shadow and credit invoice types; and correction history.
 - Budgets and accruals: matter and phase planning, alternative fee arrangements,
   practice-group and entity rollups, fiscal calendars, burn views, firm proposals,
   accrual collection, and close controls.
@@ -51,9 +56,9 @@ replace legacy enterprise legal management (ELM) and e-billing tools.
   Enabled by an administrator; time entries remain personal and separate
   from outside-counsel invoices and spend.
 
-Donna provides read-only record lookup in the internal application, with current
-access checks, explicit record selection, source links, and deterministic
-financial values. Voice and action-taking remain in development.
+Donna, the in-app assistant, answers record questions with current access
+checks, source links, and calculated (not model-generated) financial values. Any
+change Donna proposes is staged for the user to confirm and is audited.
 Optional passkeys for local accounts are implemented and can be enabled during
 identity setup. They are not enabled by default; corporate sign-in policies
 remain with the organization’s identity provider.
@@ -61,13 +66,13 @@ Deployment and external integration requirements are agreed during evaluation.
 
 ## Product evaluation
 
-Private preview, by invitation. Prospective customers can request a private
-walkthrough and a dedicated sandbox populated with synthetic matters, firms,
-rate cards, invoices, budgets, accruals, and reports, provisioned under mutual
-NDA. The sandbox supports
-hands-on product evaluation without customer-data migration, production-system
-connections, or a full implementation project. It must not be used for
-privileged, confidential, personal, or production data.
+Private preview, by invitation. Teams start with a guided walkthrough with no
+IT setup. Dedicated sandboxes, pre-loaded with synthetic matters, firms, rate
+cards, invoices, budgets, accruals, and reports, are provisioned by invitation
+under mutual NDA. There is no immediate self-serve sandbox access. The sandbox
+supports hands-on evaluation without customer-data migration or production-system
+connections, and must not be used for privileged, confidential, personal, or
+production data.
 
 ## Security statements
 
@@ -75,18 +80,22 @@ privileged, confidential, personal, or production data.
   row-level security in addition to application authorization.
 - In-house and outside counsel users operate in distinct identity contexts.
 - Material workflow and financial events retain append-only audit history.
-- AI may assist review and report composition, but professional decisions and
-  deterministic monetary calculations remain outside the model.
-- The company does not currently represent the product as SOC 2 certified.
-  Certification claims will be published only when earned.
+- Corporate SSO for in-house teams; role-based approval thresholds and
+  permission checks before every action.
+- AI may assist review and report composition: it flags and proposes, a person
+  approves, and monetary calculations stay outside the model.
+- The eBilling Company is not currently SOC 2 certified. Control narratives,
+  deployment architecture, and the certification roadmap are shared during
+  diligence. Certification claims will be published only when earned.
 
 ## Pages
 
-- Home: https://theebillingcompany.com/
-- System: https://theebillingcompany.com/system
-- Security: https://theebillingcompany.com/security
-- Product sandbox: https://theebillingcompany.com/sandbox
-- Contact: hello@theebillingcompany.com
+- Home (The eBilling Company | Legal Spend, e-Billing & Matter Management):
+  https://theebillingcompany.com/
+- System & Capabilities, with Specs & FAQ: https://theebillingcompany.com/system
+- Security Architecture, with Specs & FAQ: https://theebillingcompany.com/security
+- Product Sandbox & Walkthroughs: https://theebillingcompany.com/sandbox
+- Contact: hello@theebillingcompany.com, or Request Walkthrough on the home page
 
 Also reachable through https://ebillingcompany.com/ and
 https://theebillingsystem.com/.

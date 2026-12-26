@@ -505,7 +505,7 @@ h3 { font-weight: 600; line-height: 1.25; letter-spacing: -0.015em; }
 .feature-stack { margin-top: 1rem; display: grid; border-top: 1px solid var(--line-strong); }
 .feature-row { padding: 2.6rem 0; display: grid; grid-template-columns: 70px minmax(14rem, 0.8fr) minmax(20rem, 1.2fr); gap: 2rem; border-bottom: 1px solid var(--line); }
 .feature-index { color: var(--green-ink); font: 500 0.78rem/2 var(--mono); letter-spacing: 0.06em; }
-.feature-row h2 { font-size: clamp(1.5rem, 2.8vw, 2.1rem); letter-spacing: -0.03em; }
+.feature-row h3 { margin: 0; font-size: clamp(1.5rem, 2.8vw, 2.1rem); line-height: 1.04; letter-spacing: -0.03em; }
 .feature-copy > p { margin-top: 0; color: var(--muted); }
 .feature-list { margin: 1.2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem 1.5rem; list-style: none; }
 .feature-list li { position: relative; padding-left: 1.1rem; font-size: 0.92rem; }
@@ -1309,4 +1309,16 @@ body::after { right: 20px; }
 .iso .cut { color: transparent !important; }
 @media print {
   .iso :is(.chip, .tile, .icard, .rtile), .iso :is(.chip, .icard) em { color: transparent !important; }
+}
+
+/* Weston 12/26 Part 10: Specs & FAQ. Every answer is open in the HTML (and
+   mirrored 1:1 in the page's FAQPage JSON-LD); the numbers are CSS only. */
+.faq-list { margin-top: 2.4rem; counter-reset: faq; border-top: 1px solid var(--line-strong); }
+.faq-item { padding: 1.5rem 0; display: grid; grid-template-columns: 80px minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 2rem; border-bottom: 1px solid var(--line); counter-increment: faq; }
+.faq-item::before { content: counter(faq, decimal-leading-zero); color: var(--green-ink); font: 500 0.78rem/1.9 var(--mono); }
+.faq-item h3 { margin: 0; font-size: 1.12rem; letter-spacing: -0.015em; }
+.faq-item p { margin: 0; color: var(--ink-2); }
+@media (max-width: 720px) {
+  .faq-item { grid-template-columns: 42px 1fr; gap: 0.5rem; padding: 1.25rem 0; }
+  .faq-item p { grid-column: 2; color: var(--muted); }
 }

@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Security Architecture | The eBilling Company</title>
-  <meta name="description" content="Review the security architecture behind The eBilling System, including strict data boundaries, segregated vendor access, immutable audit trails, and AI that proposes while your team decides." />
+  <meta name="description" content="Corporate SSO, tenant/matter isolation, immutable audit trails, human-in-the-loop AI, and transparent SOC 2 roadmap." />
   <link rel="canonical" href="https://theebillingcompany.com/security" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
@@ -13,8 +13,8 @@
   <meta name="theme-color" content="#0d3b32" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="The eBilling Company" />
-  <meta property="og:title" content="Security by architecture" />
-  <meta property="og:description" content="How The eBilling System protects legal and financial workflows beneath the interface." />
+  <meta property="og:title" content="Security Architecture | The eBilling Company" />
+  <meta property="og:description" content="Corporate SSO, tenant/matter isolation, immutable audit trails, human-in-the-loop AI, and transparent SOC 2 roadmap." />
   <meta property="og:url" content="https://theebillingcompany.com/security" />
   <meta property="og:image" content="https://theebillingcompany.com/social-card.png" />
   <meta property="og:image:width" content="1200" />
@@ -26,6 +26,40 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;450;500;600;650;700&amp;family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://theebillingcompany.com/security#faq",
+    "url": "https://theebillingcompany.com/security",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How does The eBilling Company isolate matters and outside counsel data?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Database-enforced tenant and matter boundaries (PostgreSQL row-level security) separate internal teams, segregated outside-counsel portals, and financial records, paired with corporate SSO, permission checks, and immutable audit logs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What authentication and audit controls exist?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Corporate SSO for in-house teams, separate accounts for outside counsel, role-based approval thresholds, and immutable, timestamped audit logs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is The eBilling Company SOC 2 certified?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The eBilling Company is not currently SOC 2 certified; control narratives, deployment architecture, and the certification roadmap are shared during diligence."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -65,6 +99,15 @@
 
     <section class="section">
       <div class="assurance-panel"><div><p class="eyebrow">Assurance without badge theater</p><h2>We will claim certifications <span class="tone">when they are earned.</span></h2></div><p>The product is not currently represented as SOC 2 certified. As a startup, we are prioritizing customer-relevant controls, evidence collection, and a staged assurance roadmap rather than displaying unearned badges. Control narratives, deployment architecture, and the certification roadmap are shared during diligence.</p></div>
+    </section>
+
+    <section class="section faq-section" aria-labelledby="faq-title">
+      <div class="section-heading"><p class="eyebrow">Specs &amp; FAQ</p><h2 id="faq-title">Security questions, <span class="tone">answered plainly.</span></h2></div>
+      <div class="faq-list">
+        <article class="faq-item"><h3>How does The eBilling Company isolate matters and outside counsel data?</h3><p>Database-enforced tenant and matter boundaries (PostgreSQL row-level security) separate internal teams, segregated outside-counsel portals, and financial records, paired with corporate SSO, permission checks, and immutable audit logs.</p></article>
+        <article class="faq-item"><h3>What authentication and audit controls exist?</h3><p>Corporate SSO for in-house teams, separate accounts for outside counsel, role-based approval thresholds, and immutable, timestamped audit logs.</p></article>
+        <article class="faq-item"><h3>Is The eBilling Company SOC 2 certified?</h3><p>No. The eBilling Company is not currently SOC 2 certified; control narratives, deployment architecture, and the certification roadmap are shared during diligence.</p></article>
+      </div>
     </section>
 
     <section class="section sandbox-preview">
