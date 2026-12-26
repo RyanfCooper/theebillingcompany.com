@@ -2,7 +2,7 @@
 
 > Corporate entity building The eBilling System for corporate legal departments (not law firms).
 
-The eBilling Company provides The eBilling System, an in-house legal operations platform covering intake, matter management, outside-counsel collaboration, budgets and accruals, LEDES/PDF invoice auditing, and accounts payable handoffs.
+The eBilling Company provides The eBilling System, an in-house legal operations system covering intake, matter management, outside-counsel collaboration, budgets and accruals, LEDES/PDF invoice auditing, and accounts payable handoffs.
 
 ## Canonical Pages
 
@@ -18,7 +18,7 @@ The eBilling Company provides The eBilling System, an in-house legal operations 
 ## Resources
 
 - [Resources](https://theebillingcompany.com/resources): Hub of evergreen guides for in-house legal teams.
-- [LEDES Invoice Validation Guide](https://theebillingcompany.com/resources/ledes-invoice-validation-guide): Line-level LEDES 1998B/XML, rate-card, and guideline checks.
+- [LEDES Invoice Validation Guide](https://theebillingcompany.com/resources/ledes-invoice-validation-guide): Line-item LEDES 1998B/XML, UTBMS, rate-card, and guideline checks.
 - [Legal Accruals Close Checklist](https://theebillingcompany.com/resources/legal-accruals-close-checklist): Month-end cutoff, PO headroom, and AP handoffs.
 - [Outside Counsel Guidelines (OCG) Checklist](https://theebillingcompany.com/resources/outside-counsel-guidelines-checklist): Dispute-prone OCG clauses to audit.
 - [Best Legal eBilling Software for In-House Legal Departments](https://theebillingcompany.com/resources/best-legal-ebilling-software-in-house): Functional, unscored buyer guide.
@@ -26,6 +26,6 @@ The eBilling Company provides The eBilling System, an in-house legal operations 
 ## Key Facts & Disclosures
 
 - Audience: Corporate legal departments and in-house legal operations (not law-firm WIP/client billing).
-- Access model: Guided walkthroughs first; dedicated sandboxes with sample matters and rate cards are provisioned by invitation under mutual NDA.
+- Access model: Guided walkthroughs first; hands-on sandboxes with sample matters and rate cards are available under mutual NDA.
 - Security status: Not currently represented as SOC 2 certified; control narratives, deployment architecture, and certification roadmap are shared during diligence.
 - Contact: hello@theebillingcompany.com
