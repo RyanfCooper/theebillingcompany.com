@@ -1,101 +1,23 @@
 # The eBilling Company
 
-> The eBilling Company builds The eBilling System, an in-house legal operations
-> platform for legal spend management, e-billing (ebilling), and matter
-> management, with a collaboration portal for outside counsel.
+> Corporate entity building The eBilling System for corporate legal departments (not law firms).
 
-Topics: e-billing, ebilling, legal spend management, matter management, outside
-counsel collaboration, LEDES invoice auditing, accruals, and accounts payable
-(AP) exports. Contact: hello@theebillingcompany.com.
+The eBilling Company provides The eBilling System, an in-house legal operations platform covering intake, matter management, outside-counsel collaboration, budgets and accruals, LEDES/PDF invoice auditing, and accounts payable handoffs.
 
-## Positioning
+## Canonical Pages
 
-The system connects the legal operating lifecycle from business request and
-matter creation through outside counsel collaboration, invoice review, budgets,
-accruals, Accounts Payable handoff, payment status, and reporting. It is
-broader than a spend-only point tool because the matter remains the shared
-system of record for both work and financial activity. It is designed to
-replace legacy enterprise legal management (ELM) and e-billing tools.
+- [Home](https://theebillingcompany.com/): Overview of The eBilling System and end-to-end legal workflows.
+- [System](https://theebillingcompany.com/system): Intake, matter management, outside-counsel portal, e-billing/ebilling, budgets, and AP exports.
+- [Security](https://theebillingcompany.com/security): Tenant and matter isolation, corporate SSO, immutable audit logs, and assurance disclosures.
+- [Sandbox](https://theebillingcompany.com/sandbox): Guided walkthroughs and invitation-only sandbox access under mutual NDA.
 
-## System areas
+## Optional Reference
 
-- Intake and matter management: configurable requests, governed fields and
-  managed lists, pending status, required closure details, people, tasks, files,
-  favorites, recents, and matter access controls.
-- Outside counsel collaboration: firm and office billing records, separate
-  portal identities, client grants, matter updates, timekeepers, rate requests,
-  budgets, accruals, invoice submission, and post-matter firm scorecards. Search
-  and paging cover the complete authorized directories, with current rate dates
-  and submission-batch counts.
-- Legal e-billing: LEDES (1998B, 1998BI, XML 2.0/2.1), PDF, and manual intake;
-  rate-card, budget, duplicate, and guideline validation; AI review that flags
-  anomalies and proposes line-item adjustments a person approves; threshold-based
-  escalation; shadow and credit invoice types; and correction history.
-- Budgets and accruals: matter and phase planning, alternative fee arrangements,
-  practice-group and entity rollups, fiscal calendars, burn views, firm proposals,
-  accrual collection, and close controls.
-- Finance loop: simple purchase-order requests and internal approvals with
-  automatic PO numbers; optional accounting decision callbacks; invoice-to-PO
-  balances, allocations, Accounts Payable batches, per-system office billing
-  identities, recorded payments, and managed currency rates. Immutable export
-  snapshots retain delivery attempts and explicit review for uncertain outcomes.
-- Reporting: a self-service cross-object builder with live previews, charts,
-  text-to-report assistance, private/role/workspace sharing, scheduled email,
-  and Excel/CSV/PDF exports; modular dashboards and cited review flags.
-- Documents: Word templates with merge tags and test merges, record-side
-  generation, PDF conversion, and iManage/NetDocuments/SharePoint adapters.
-  External DMS connections require validation against the customer's tenant.
-- Administration: six-entity CSV import with mapping, validation and error
-  files; cascading lists; email rules and delivery logs; login announcements;
-  user profiles, preferences, and delegation. Data health checks surface
-  inconsistent records; import previews and outcomes retain audit evidence.
+- [Corporate e-Billing vs. Legacy ELM](https://theebillingcompany.com/compare/corporate-ebilling-vs-legacy-elm): Buyer-fit comparison for in-house legal teams.
 
-- Internal timekeeping: optional personal Monday-to-Sunday timesheets linked
-  to accessible matters or standard activities, with decimal or H:MM entry,
-  private daily notes, automatic row carryover, and save/conflict recovery.
-  Enabled by an administrator; time entries remain personal and separate
-  from outside-counsel invoices and spend.
+## Key Facts & Disclosures
 
-Donna, the in-app assistant, answers record questions with current access
-checks, source links, and calculated (not model-generated) financial values. Any
-change Donna proposes is staged for the user to confirm and is audited.
-Optional passkeys for local accounts are implemented and can be enabled during
-identity setup. They are not enabled by default; corporate sign-in policies
-remain with the organization’s identity provider.
-Deployment and external integration requirements are agreed during evaluation.
-
-## Product evaluation
-
-Private preview, by invitation. Teams start with a guided walkthrough with no
-IT setup. Dedicated sandboxes, pre-loaded with synthetic matters, firms, rate
-cards, invoices, budgets, accruals, and reports, are provisioned by invitation
-under mutual NDA. There is no immediate self-serve sandbox access. The sandbox
-supports hands-on evaluation without customer-data migration or production-system
-connections, and must not be used for privileged, confidential, personal, or
-production data.
-
-## Security statements
-
-- Tenant, matter, and firm access boundaries are enforced with PostgreSQL
-  row-level security in addition to application authorization.
-- In-house and outside counsel users operate in distinct identity contexts.
-- Material workflow and financial events retain append-only audit history.
-- Corporate SSO for in-house teams; role-based approval thresholds and
-  permission checks before every action.
-- AI may assist review and report composition: it flags and proposes, a person
-  approves, and monetary calculations stay outside the model.
-- The eBilling Company is not currently SOC 2 certified. Control narratives,
-  deployment architecture, and the certification roadmap are shared during
-  diligence. Certification claims will be published only when earned.
-
-## Pages
-
-- Home (The eBilling Company | Legal Spend, e-Billing & Matter Management):
-  https://theebillingcompany.com/
-- System & Capabilities, with Specs & FAQ: https://theebillingcompany.com/system
-- Security Architecture, with Specs & FAQ: https://theebillingcompany.com/security
-- Product Sandbox & Walkthroughs: https://theebillingcompany.com/sandbox
-- Contact: hello@theebillingcompany.com, or Request Walkthrough on the home page
-
-Also reachable through https://ebillingcompany.com/ and
-https://theebillingsystem.com/.
+- Audience: Corporate legal departments and in-house legal operations (not law-firm WIP/client billing).
+- Access model: Guided walkthroughs first; dedicated sandboxes with sample matters and rate cards are provisioned by invitation under mutual NDA.
+- Security status: Not currently represented as SOC 2 certified; control narratives, deployment architecture, and certification roadmap are shared during diligence.
+- Contact: hello@theebillingcompany.com
