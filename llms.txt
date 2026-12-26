@@ -15,6 +15,14 @@ The eBilling Company provides The eBilling System, an in-house legal operations 
 
 - [Corporate e-Billing vs. Legacy ELM](https://theebillingcompany.com/compare/corporate-ebilling-vs-legacy-elm): Buyer-fit comparison for in-house legal teams.
 
+## Resources
+
+- [Resources](https://theebillingcompany.com/resources): Hub of evergreen guides for in-house legal teams.
+- [LEDES Invoice Validation Guide](https://theebillingcompany.com/resources/ledes-invoice-validation-guide): Line-level LEDES 1998B/XML, rate-card, and guideline checks.
+- [Legal Accruals Close Checklist](https://theebillingcompany.com/resources/legal-accruals-close-checklist): Month-end cutoff, PO headroom, and AP handoffs.
+- [Outside Counsel Guidelines (OCG) Checklist](https://theebillingcompany.com/resources/outside-counsel-guidelines-checklist): Dispute-prone OCG clauses to audit.
+- [Best Legal eBilling Software for In-House Legal Departments](https://theebillingcompany.com/resources/best-legal-ebilling-software-in-house): Functional, unscored buyer guide.
+
 ## Key Facts & Disclosures
 
 - Audience: Corporate legal departments and in-house legal operations (not law-firm WIP/client billing).
