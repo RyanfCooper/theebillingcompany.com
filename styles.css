@@ -531,12 +531,12 @@ h3 { font-weight: 600; line-height: 1.25; letter-spacing: -0.015em; }
 .control-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .control-grid article { min-height: 220px; padding: 1.8rem; }
 .control-number { display: block; margin-bottom: 1.4rem; color: var(--green-ink); font: 500 0.74rem/1.3 var(--mono); letter-spacing: 0.06em; }
-.architecture-flow { margin-top: 2.4rem; display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line-strong); border-radius: var(--radius); overflow: hidden; background: var(--card); }
-.architecture-flow div { position: relative; padding: 1.6rem 1.4rem; }
-.architecture-flow div + div { border-left: 1px solid var(--line); }
-.architecture-flow div:not(:last-child)::after { content: '→'; position: absolute; right: -0.75rem; top: 50%; z-index: 2; width: 1.5rem; height: 1.5rem; display: grid; place-items: center; color: var(--green); background: var(--gold); border-radius: 50%; transform: translateY(-50%); font-size: 0.75rem; font-weight: 700; }
-.architecture-flow strong { display: block; font-weight: 600; }
-.architecture-flow span { display: block; margin-top: 0.35rem; color: var(--muted); font-size: 0.86rem; }
+.architecture-flow { margin: 2.4rem 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line-strong); border-radius: var(--radius); overflow: hidden; background: var(--card); }
+.architecture-flow li { position: relative; padding: 1.6rem 1.4rem; }
+.architecture-flow li + li { border-left: 1px solid var(--line); }
+.architecture-flow li:not(:last-child)::after { content: '→'; position: absolute; right: -0.75rem; top: 50%; z-index: 2; width: 1.5rem; height: 1.5rem; display: grid; place-items: center; color: var(--green); background: var(--gold); border-radius: 50%; transform: translateY(-50%); font-size: 0.75rem; font-weight: 700; }
+.architecture-flow h3 { margin: 0.55rem 0 0; font-size: 1rem; font-weight: 600; letter-spacing: -0.01em; }
+.architecture-flow p { margin: 0.35rem 0 0; color: var(--muted); font-size: 0.86rem; }
 .assurance-panel, .honesty-note, .sandbox-note { padding: clamp(1.6rem, 4vw, 2.8rem); display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 3rem; background: var(--gold-soft); border: 1px solid rgba(231, 180, 81, 0.55); border-radius: 20px; }
 .assurance-panel h2, .honesty-note h2, .sandbox-note h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); }
 .assurance-panel p, .honesty-note p, .sandbox-note p { margin: 0; color: var(--ink-2); }
@@ -573,9 +573,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .firm-proof { max-width: 34rem; }
   .feature-row { grid-template-columns: 50px 0.8fr 1.2fr; }
   .architecture-flow { grid-template-columns: repeat(2, 1fr); }
-  .architecture-flow div:nth-child(2)::after { display: none; }
-  .architecture-flow div:nth-child(3) { border-left: 0; }
-  .architecture-flow div:nth-child(n + 3) { border-top: 1px solid var(--line); }
+  .architecture-flow li:nth-child(2)::after { display: none; }
+  .architecture-flow li:nth-child(3) { border-left: 0; }
+  .architecture-flow li:nth-child(n + 3) { border-top: 1px solid var(--line); }
 }
 
 @media (max-width: 720px) {
@@ -613,9 +613,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .feature-row { grid-template-columns: 1fr; gap: 0.6rem; }
   .feature-list, .audience-grid, .control-grid, .metric-grid, .fit-grid { grid-template-columns: 1fr; }
   .architecture-flow { grid-template-columns: 1fr; }
-  .architecture-flow div { border-left: 0 !important; border-top: 1px solid var(--line); }
-  .architecture-flow div:first-child { border-top: 0; }
-  .architecture-flow div::after { display: none !important; }
+  .architecture-flow li { border-left: 0 !important; border-top: 1px solid var(--line); }
+  .architecture-flow li:first-child { border-top: 0; }
+  .architecture-flow li::after { display: none !important; }
   .access-step { grid-template-columns: 42px 1fr; gap: 0.5rem; }
   .access-step p { grid-column: 2; }
   .workflow-section::before, .firm-section::before { inset: 12px; }
@@ -1278,3 +1278,35 @@ body::after { right: 20px; }
 /* Chapter facts: the lead words carry the line so the list scans fast. */
 .ch-facts li { color: var(--ink-2); font-weight: 450; }
 .ch-facts li strong { color: var(--ink); font-weight: 650; }
+
+/* Weston 12/26 Part 9: one primary button per band; the second action is a text link. */
+.hero-cta .text-link { align-self: center; padding: 0.4rem 0.2rem; }
+.hero-link { color: #f3f0e2; }
+.hero-link:hover { color: white; }
+.grid-cta { margin-top: 2rem; display: flex; justify-content: center; }
+.section-heading > p:not(.eyebrow) { max-width: 44rem; color: var(--muted); }
+.flow-num { color: var(--green-ink); font: 500 0.76rem/1 var(--mono); letter-spacing: 0.06em; }
+.guardrails { margin: 0; padding: 0; list-style: none; }
+.guardrails li { position: relative; padding: 0.8rem 0 0.8rem 1.8rem; color: var(--ink-2); border-bottom: 1px solid rgba(154, 106, 20, 0.22); }
+.guardrails li:first-child { padding-top: 0.2rem; }
+.guardrails li:first-child::before { top: 0.3rem; }
+.guardrails li::before { content: '✓'; position: absolute; left: 0; top: 0.9rem; width: 18px; height: 18px; display: grid; place-items: center; color: white; background: var(--green); border-radius: 50%; font-size: 0.62rem; font-weight: 700; }
+.guardrails strong { color: var(--ink); font-weight: 650; }
+.site-foot .foot-meta a { color: var(--green-ink); text-decoration: none; }
+.site-foot .foot-meta a:hover { text-decoration: underline; }
+@media (max-width: 720px) {
+  .site-foot nav { flex-wrap: nowrap; gap: 0 1.1rem; white-space: nowrap; }
+  .hero-cta .text-link { flex: 1 1 100%; justify-content: center; }
+}
+@media (max-width: 400px) {
+  .site-foot nav { gap: 0 0.85rem; font-size: 0.82rem; }
+}
+@media (max-width: 359px) {
+  .site-foot nav { flex-wrap: wrap; gap: 0.4rem 0.85rem; }
+}
+/* An isometric label the frame would cut is blanked (set by the home-page script);
+   in print every label is blanked, since a PDF capture re-crops the fields. */
+.iso .cut { color: transparent !important; }
+@media print {
+  .iso :is(.chip, .tile, .icard, .rtile), .iso :is(.chip, .icard) em { color: transparent !important; }
+}
