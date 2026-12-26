@@ -26,6 +26,6 @@ The eBilling Company provides The eBilling System, an in-house legal operations 
 ## Key Facts & Disclosures
 
 - Audience: Corporate legal departments and in-house legal operations (not law-firm WIP/client billing).
-- Access model: Guided walkthroughs first; dedicated sandboxes with sample matters and rate cards are provisioned by invitation under mutual NDA.
+- Access model: Guided walkthroughs first; hands-on sandboxes with sample matters and rate cards are available under mutual NDA.
 - Security status: Not currently represented as SOC 2 certified; control narratives, deployment architecture, and certification roadmap are shared during diligence.
 - Contact: hello@theebillingcompany.com
