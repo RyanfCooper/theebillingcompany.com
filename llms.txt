@@ -13,7 +13,7 @@ The eBilling Company provides The eBilling System, an in-house legal operations 
 
 ## Optional Reference
 
-- [Corporate Legal eBilling vs. Legacy ELM](https://theebillingcompany.com/compare/corporate-ebilling-vs-legacy-elm): How corporate legal eBilling compares to legacy Enterprise Legal Management (ELM) tools and spreadsheets for in-house legal teams.
+- [The eBilling System vs. Legacy ELM & Spreadsheets](https://theebillingcompany.com/compare/corporate-ebilling-vs-legacy-elm): How The eBilling System compares to legacy Enterprise Legal Management (ELM) tools and spreadsheets for in-house legal teams, including evaluation, AI review, and reporting.
 
 ## Resources
 

@@ -1453,3 +1453,5 @@ body::after { right: 20px; }
 .resource-hero + .section { padding-top: clamp(2.5rem, 4vw, 3.5rem); }
 .resource-card { border-color: var(--line-strong, var(--line)); box-shadow: none; }
 .resource-card:hover { box-shadow: none; border-color: rgba(15, 26, 22, 0.32); }
+/* Weston 12/28 Part 7: /compare fit cards share the editorial hairline. */
+.fit-grid article { border: 1px solid var(--line-strong, var(--line)); box-shadow: none; }
