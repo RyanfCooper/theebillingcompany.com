@@ -1420,3 +1420,31 @@ body::after { right: 20px; }
   .compare-table.neutral tbody th { width: auto; }
   .site-foot .foot-sub { flex-wrap: wrap; white-space: normal; gap: 0.4rem 1.1rem !important; }
 }
+
+/* Weston 12/28 Parts 3-4: editorial hero panels, centered hero grid, walkthrough landing, sandbox card grid. */
+.page-hero-grid { align-items: center; }
+.page-hero .page-summary { padding: 1.5rem 1.6rem 0.4rem; background: rgba(255, 252, 244, 0.55); border: 1px solid var(--line-strong, var(--line)); border-radius: 14px; box-shadow: none; }
+.page-hero .page-summary strong { margin-bottom: 0.45rem; font-size: 1.12rem; }
+.page-hero .page-summary p { font-size: 0.95rem; line-height: 1.5; }
+.page-hero .page-summary ul { margin-top: 1.1rem; padding-top: 0; gap: 0; border-top: 0; }
+.page-hero .page-summary li { padding: 0.72rem 0; padding-left: 0; border-top: 1px solid var(--line); font-size: 0.94rem; line-height: 1.4; }
+.page-hero .page-summary li::before { content: none; display: none; }
+.security-hero .page-summary { color: #f3efe4; background: rgba(255, 255, 255, 0.05); border-color: rgba(255, 255, 255, 0.18); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.security-hero .page-summary strong { color: #fbf8f0; }
+.security-hero .page-summary p { color: rgba(243, 239, 228, 0.72); }
+.security-hero .page-summary li { color: rgba(243, 239, 228, 0.92); border-top-color: rgba(255, 255, 255, 0.14); }
+@media (min-width: 901px) {
+  .page-hero { padding-top: clamp(2.5rem, 5vw, 4.5rem); padding-bottom: clamp(3rem, 6vw, 5rem); }
+  .page-hero h1 { font-size: clamp(2.6rem, 5vw, 4.4rem); }
+}
+
+/* Request Walkthrough landing: eyebrow sits ~20px under the sticky header, previous section stays behind it. */
+#contact { --contact-pad: clamp(3.5rem, 6vw, 5.5rem); padding-top: var(--contact-pad); scroll-margin-top: calc(-8px - var(--contact-pad)); }
+.contact-form { gap: 0.8rem; padding: clamp(1.4rem, 2.6vw, 1.9rem); }
+.contact-form textarea { min-height: 5.5rem; }
+.contact-form input[type="email"] { padding-right: 2.75rem; }
+
+/* Sandbox grid: single-line titles, aligned rows, hairline cards. */
+.metric-grid article { border: 1px solid var(--line-strong, var(--line)); box-shadow: none; }
+.metric-grid article strong { font-size: 1.45rem; line-height: 1.1; white-space: nowrap; margin-bottom: 0.55rem; }
+.metric-grid article h3 { line-height: 1.25; }
