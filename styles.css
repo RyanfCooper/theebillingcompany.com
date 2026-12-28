@@ -1448,3 +1448,8 @@ body::after { right: 20px; }
 .metric-grid article { border: 1px solid var(--line-strong, var(--line)); box-shadow: none; }
 .metric-grid article strong { font-size: 1.45rem; line-height: 1.1; white-space: nowrap; margin-bottom: 0.55rem; }
 .metric-grid article h3 { line-height: 1.25; }
+/* Weston 12/28 Parts 5-6: /resources hero sits closer to the guides; guide cards use the editorial hairline. */
+.page-hero.resource-hero { padding-bottom: clamp(1.75rem, 3vw, 2.5rem); }
+.resource-hero + .section { padding-top: clamp(2.5rem, 4vw, 3.5rem); }
+.resource-card { border-color: var(--line-strong, var(--line)); box-shadow: none; }
+.resource-card:hover { box-shadow: none; border-color: rgba(15, 26, 22, 0.32); }
