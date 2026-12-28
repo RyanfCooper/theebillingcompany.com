@@ -7,20 +7,20 @@ The eBilling Company provides The eBilling System, an in-house legal operations 
 ## Canonical Pages
 
 - [Home](https://theebillingcompany.com/): Overview of The eBilling System and end-to-end legal workflows.
-- [System](https://theebillingcompany.com/system): Intake, matter management, outside-counsel portal, e-billing/ebilling, budgets, and AP exports.
+- [System](https://theebillingcompany.com/system): Intake, matter management, outside-counsel portal, legal eBilling, budgets, and AP exports.
 - [Security](https://theebillingcompany.com/security): Tenant and matter isolation, corporate SSO, permanent audit logs, and assurance disclosures.
 - [Sandbox](https://theebillingcompany.com/sandbox): Guided walkthroughs and hands-on sandbox access on request under mutual NDA.
 
 ## Optional Reference
 
-- [Corporate e-Billing vs. Legacy ELM](https://theebillingcompany.com/compare/corporate-ebilling-vs-legacy-elm): Buyer-fit comparison for in-house legal teams.
+- [Corporate Legal eBilling vs. Legacy ELM](https://theebillingcompany.com/compare/corporate-ebilling-vs-legacy-elm): How corporate legal eBilling compares to legacy Enterprise Legal Management (ELM) tools and spreadsheets for in-house legal teams.
 
 ## Resources
 
-- [Resources](https://theebillingcompany.com/resources): Hub of evergreen guides for in-house legal teams.
-- [LEDES Invoice Validation Guide](https://theebillingcompany.com/resources/ledes-invoice-validation-guide): Line-item LEDES 1998B/XML, UTBMS, rate-card, and guideline checks.
+- [Resources](https://theebillingcompany.com/resources): Practical guides for in-house legal teams, each starting with a direct answer and a checklist.
+- [Electronic Invoice Validation Guide](https://theebillingcompany.com/resources/ledes-invoice-validation-guide): Rate-card, guideline, and billing checks that catch errors before invoices reach approval queues.
 - [Legal Accruals Close Checklist](https://theebillingcompany.com/resources/legal-accruals-close-checklist): Month-end cutoff, PO headroom, and AP handoffs.
-- [Outside Counsel Guidelines (OCG) Checklist](https://theebillingcompany.com/resources/outside-counsel-guidelines-checklist): Dispute-prone OCG clauses to audit.
+- [Outside Counsel Guidelines (OCG) Checklist](https://theebillingcompany.com/resources/outside-counsel-guidelines-checklist): Rules that prevent billing disputes, how to write them clearly, and how to handle exceptions.
 - [Best Legal eBilling Software for In-House Legal Departments](https://theebillingcompany.com/resources/best-legal-ebilling-software-in-house): Functional, unscored buyer guide.
 
 ## Key Facts & Disclosures
