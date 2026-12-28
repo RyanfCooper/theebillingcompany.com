@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Security Architecture | The eBilling Company</title>
-  <meta name="description" content="Corporate SSO, tenant/matter isolation, immutable audit trails, human-in-the-loop AI, and transparent SOC 2 roadmap." />
+  <meta name="description" content="Corporate SSO, tenant/matter isolation, permanent audit trails, AI-assisted review with human approval, and transparent SOC 2 roadmap." />
   <link rel="canonical" href="https://theebillingcompany.com/security" />
   <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt">
   <link rel="icon" href="/favicon.ico?v=2" sizes="any" />
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="The eBilling Company" />
   <meta property="og:title" content="Security Architecture | The eBilling Company" />
-  <meta property="og:description" content="Corporate SSO, tenant/matter isolation, immutable audit trails, human-in-the-loop AI, and transparent SOC 2 roadmap." />
+  <meta property="og:description" content="Corporate SSO, tenant/matter isolation, permanent audit trails, AI-assisted review with human approval, and transparent SOC 2 roadmap." />
   <meta property="og:url" content="https://theebillingcompany.com/security" />
   <meta property="og:image" content="https://theebillingcompany.com/social-card.png" />
   <meta property="og:image:width" content="1200" />
@@ -38,7 +38,7 @@
         "@id": "https://theebillingcompany.com/security#webpage",
         "url": "https://theebillingcompany.com/security",
         "name": "Security Architecture | The eBilling Company",
-        "description": "Corporate SSO, tenant/matter isolation, immutable audit trails, human-in-the-loop AI, and transparent SOC 2 roadmap.",
+        "description": "Corporate SSO, tenant/matter isolation, permanent audit trails, AI-assisted review with human approval, and transparent SOC 2 roadmap.",
         "isPartOf": {
           "@id": "https://theebillingcompany.com/#website"
         },
@@ -65,7 +65,7 @@
             "name": "How does The eBilling Company isolate matters and outside counsel data?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Database-enforced tenant and matter boundaries (PostgreSQL row-level security) separate internal teams, segregated vendor portals, and financial records, paired with corporate SSO, role-based permission checks, and immutable audit logs."
+              "text": "Database-enforced tenant and matter boundaries separate internal teams, segregated vendor portals, and financial records—paired with corporate SSO, role-based permission checks, and permanent audit logs. Technical architecture details are shared during security diligence."
             }
           },
           {
@@ -73,7 +73,7 @@
             "name": "What authentication and audit controls exist?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Corporate SSO for in-house teams, separate accounts for outside counsel and legal vendors, role-based access control (RBAC) with financial approval thresholds, and immutable, timestamped audit logs."
+              "text": "Corporate SSO for in-house teams, separate accounts for outside counsel and legal vendors, role-based access control (RBAC) with financial approval thresholds, and permanent, timestamped audit logs."
             }
           },
           {
@@ -89,7 +89,7 @@
             "name": "How is AI invoice review governed, and how is privileged matter data protected?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Human-in-the-loop AI flags guideline exceptions and proposes line-item adjustments, and a person approves every change before it applies. Privileged matter narratives and billing records remain isolated within your tenant boundaries, and full AI data-handling and retention details are shared during security diligence. Customer matter and billing data is never used to train foundation models."
+              "text": "AI-assisted review flags guideline exceptions and proposes line-item adjustments, and a person approves every change before it applies. Privileged matter narratives and billing records remain isolated within your tenant boundaries, and full AI data-handling and retention details are shared during security diligence. Customer matter and billing data is never used to train foundation models."
             }
           }
         ]
@@ -110,16 +110,16 @@
       <p class="breadcrumb"><a href="/">Home</a> / Security</p>
       <div class="page-hero-grid">
         <div><p class="eyebrow">Security by architecture</p><h1>Controls <span class="tone">that follow the data.</span></h1><p class="lede">Legal matters involve privileged narratives, sensitive terms, and critical financial data. Our architecture enforces strict boundaries directly at the data layer, isolating matters, outside counsel, and internal teams from one another.</p><div class="hero-cta"><a class="btn btn-primary" href="/#contact">Request Security Overview</a></div></div>
-        <aside class="page-summary"><strong>Security at the core</strong><p>Enforced across the database, application, and vendor portal layers.</p><ul><li>Strict matter and tenant isolation</li><li>Segregated vendor portal access</li><li>Immutable, append-only audit trails</li><li>AI proposes. You decide.</li></ul></aside>
+        <aside class="page-summary"><strong>Security at the core</strong><p>Enforced across the database, application, and vendor portal layers.</p><ul><li>Strict matter and tenant isolation</li><li>Segregated vendor portal access</li><li>Permanent, tamper-evident audit trails</li><li>AI proposes. You decide.</li></ul></aside>
       </div>
     </section>
 
     <section class="section">
       <div class="section-heading"><p class="eyebrow">Core control areas</p><h2>Defense in depth <span class="tone">for a multi-party legal workflow.</span></h2><p>Enterprise protection applied consistently across every active matter, outside vendor portal, document export, and financial approval.</p></div>
       <div class="control-grid">
-        <article><span class="control-number">01 · DATA ISOLATION</span><h3>Strict matter and vendor boundaries</h3><p>Confidential legal narratives, documents, and rate agreements are isolated at the database layer using PostgreSQL row-level security (RLS). Outside counsel and legal vendors only see the specific matters they are authorized to access, so privileged data does not cross matters by design.</p></article>
+        <article><span class="control-number">01 · DATA ISOLATION</span><h3>Strict matter and vendor boundaries</h3><p>Confidential legal narratives, documents, and rate agreements are strictly isolated at the database level. Outside counsel and legal vendors only see the specific matters they are authorized to access, so privileged data never crosses matters or clients.</p></article>
         <article><span class="control-number">02 · ACCESS CONTROL</span><h3>Segregated in-house and vendor environments</h3><p>Your in-house team accesses the system through corporate Single Sign-On (SAML/OIDC) with role-based access control (RBAC) and enterprise governance policies. Outside counsel and legal vendors collaborate through restricted vendor portals, keeping legal discussions, internal notes, and peer billing confidential.</p></article>
-        <article><span class="control-number">03 · GOVERNANCE &amp; AUDIT</span><h3>Immutable, append-only audit trails</h3><p>Every rate change, line-item adjustment, approval, and workflow status is permanently recorded with user attribution and precise timestamps. Reconstruct complete matter and billing history for internal reviews, outside audits, or financial compliance.</p></article>
+        <article><span class="control-number">03 · GOVERNANCE &amp; AUDIT</span><h3>Permanent audit trails</h3><p>Every rate change, line-item adjustment, approval, and workflow status is permanently recorded with user attribution and precise timestamps. Reconstruct complete matter and billing history for internal reviews, outside audits, or financial compliance.</p></article>
         <article><span class="control-number">04 · FINANCIAL INTEGRITY</span><h3>Exact decimal financial records</h3><p>Automated line-item reductions, rate-card enforcement, tax allocations, and multi-currency conversions are recorded as exact decimal amounts, rounded to the cent. Every approved dollar reconciles cleanly before an invoice is exported to accounts payable.</p></article>
       </div>
     </section>
@@ -130,7 +130,7 @@
         <li><span class="flow-num">01</span><h3>Corporate SSO</h3><p>Authenticates in-house legal teams via corporate SSO and outside counsel and legal vendors through isolated, role-specific accounts.</p></li>
         <li><span class="flow-num">02</span><h3>Matter isolation</h3><p>Database-enforced boundaries ensure outside counsel, legal vendors, and restricted practice groups only see the matters they are authorized to access.</p></li>
         <li><span class="flow-num">03</span><h3>Permission checks</h3><p>Evaluates role-based access control (RBAC), financial approval thresholds, and current matter status before allowing an action.</p></li>
-        <li><span class="flow-num">04</span><h3>Immutable audit log</h3><p>Permanently records every rate adjustment, line-item approval, and record change in an append-only history.</p></li>
+        <li><span class="flow-num">04</span><h3>Permanent audit log</h3><p>Records every rate adjustment, line-item approval, and record change in a locked, permanent history.</p></li>
       </ol>
     </section>
 
@@ -141,10 +141,10 @@
     <section class="section faq-section" aria-labelledby="faq-title">
       <div class="section-heading"><p class="eyebrow">Specs &amp; FAQ</p><h2 id="faq-title">Security questions, <span class="tone">answered plainly.</span></h2></div>
       <div class="faq-list">
-        <article class="faq-item"><h3>How does The eBilling Company isolate matters and outside counsel data?</h3><p>Database-enforced tenant and matter boundaries (PostgreSQL row-level security) separate internal teams, segregated vendor portals, and financial records, paired with corporate SSO, role-based permission checks, and immutable audit logs.</p></article>
-        <article class="faq-item"><h3>What authentication and audit controls exist?</h3><p>Corporate SSO for in-house teams, separate accounts for outside counsel and legal vendors, role-based access control (RBAC) with financial approval thresholds, and immutable, timestamped audit logs.</p></article>
+        <article class="faq-item"><h3>How does The eBilling Company isolate matters and outside counsel data?</h3><p>Database-enforced tenant and matter boundaries separate internal teams, segregated vendor portals, and financial records—paired with corporate SSO, role-based permission checks, and permanent audit logs. Technical architecture details are shared during security diligence.</p></article>
+        <article class="faq-item"><h3>What authentication and audit controls exist?</h3><p>Corporate SSO for in-house teams, separate accounts for outside counsel and legal vendors, role-based access control (RBAC) with financial approval thresholds, and permanent, timestamped audit logs.</p></article>
         <article class="faq-item"><h3>Is The eBilling Company SOC 2 certified?</h3><p>No. The eBilling Company is not currently SOC 2 certified; control narratives, deployment architecture, and the certification roadmap are shared during diligence.</p></article>
-        <article class="faq-item"><h3>How is AI invoice review governed, and how is privileged matter data protected?</h3><p>Human-in-the-loop AI flags guideline exceptions and proposes line-item adjustments, and a person approves every change before it applies. Privileged matter narratives and billing records remain isolated within your tenant boundaries, and full AI data-handling and retention details are shared during security diligence. Customer matter and billing data is never used to train foundation models.</p></article>
+        <article class="faq-item"><h3>How is AI invoice review governed, and how is privileged matter data protected?</h3><p>AI-assisted review flags guideline exceptions and proposes line-item adjustments, and a person approves every change before it applies. Privileged matter narratives and billing records remain isolated within your tenant boundaries, and full AI data-handling and retention details are shared during security diligence. Customer matter and billing data is never used to train foundation models.</p></article>
       </div>
     </section>
 

@@ -8,7 +8,7 @@ The eBilling Company provides The eBilling System, an in-house legal operations 
 
 - [Home](https://theebillingcompany.com/): Overview of The eBilling System and end-to-end legal workflows.
 - [System](https://theebillingcompany.com/system): Intake, matter management, outside-counsel portal, e-billing/ebilling, budgets, and AP exports.
-- [Security](https://theebillingcompany.com/security): Tenant and matter isolation, corporate SSO, immutable audit logs, and assurance disclosures.
+- [Security](https://theebillingcompany.com/security): Tenant and matter isolation, corporate SSO, permanent audit logs, and assurance disclosures.
 - [Sandbox](https://theebillingcompany.com/sandbox): Guided walkthroughs and hands-on sandbox access on request under mutual NDA.
 
 ## Optional Reference
