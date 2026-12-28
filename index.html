@@ -362,6 +362,18 @@
       }), { rootMargin: '0px 0px -12% 0px' });
       document.querySelectorAll('.reveal').forEach((el) => rev.observe(el));
     })();
+    // Request Walkthrough from another page (/#contact) jumps before fonts and
+    // images settle, so the form can land short. Re-align once loaded.
+    (() => {
+      if (!location.hash) return;
+      const go = () => {
+        const t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        if (t) t.scrollIntoView({ block: 'start', behavior: 'instant' });
+      };
+      addEventListener('load', () => {
+        (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => requestAnimationFrame(go));
+      }, { once: true });
+    })();
     // The isometric fields bleed past their frame. A label cut by the edge
     // reads as a typo in screenshots and PDFs, so any label that is not
     // wholly inside its frame is blanked; the card shape stays.
