@@ -1323,3 +1323,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .site-foot .brand { font-size: 0.95rem; }
 .site-foot .brand-mark { width: 24px; height: 24px; }
 .site-foot > div:first-child > p { margin-top: 0.55rem; }
+
+/* Weston 12/29 Part 1 follow-up: subtle sample-data cue on homepage previews */
+.strip-cell:has(> .sample-cue) { flex-direction: column; }
+.sample-cue { align-self: stretch; margin: 0 0 0.45rem; font-family: var(--mono, ui-monospace, monospace); font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); text-align: right; }
+.sample-cue.on-dark { margin: 0.9rem 0 0; text-align: center; color: rgba(255, 255, 255, 0.5); }
