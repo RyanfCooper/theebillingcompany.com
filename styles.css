@@ -1409,3 +1409,10 @@ body { overflow-x: clip; }
 .roles-section { padding-bottom: clamp(2.25rem, 4vw, 3.25rem); }
 .roles-section + .faq-section { padding-top: clamp(1.5rem, 3vw, 2.5rem); }
 .roles-section .grid-cta { margin-top: 1.75rem; }
+
+/* Weston 12/29 Part 8: /security whitespace tightening. */
+/* Shared closing band ("Private preview. By request."): tighter internal padding on every page. */
+.section.sandbox-preview { padding-block: clamp(2.5rem, 5vw, 3.5rem); }
+/* Section rhythm: halve one side of a section gap (reused on /sandbox, /compare, /resources). */
+.section.pad-t-sm { padding-top: clamp(2.25rem, 4.5vw, 4rem); }
+.section.pad-b-sm { padding-bottom: clamp(2.25rem, 4.5vw, 4rem); }

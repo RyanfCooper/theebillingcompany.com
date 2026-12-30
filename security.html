@@ -78,10 +78,10 @@
           },
           {
             "@type": "Question",
-            "name": "Is The eBilling Company SOC 2 certified?",
+            "name": "How is data encrypted in transit and at rest?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. The eBilling Company is not currently SOC 2 certified; control narratives, deployment architecture, and the certification roadmap are shared during diligence."
+              "text": "All matter narratives, documents, and billing records are encrypted in transit (TLS) and at rest, with isolated tenant storage. Full infrastructure, hosting, and encryption specifications are shared during security diligence."
             }
           },
           {
@@ -114,17 +114,17 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section pad-b-sm">
       <div class="section-heading"><p class="eyebrow">Core control areas</p><h2>Defense in depth <span class="tone">for a multi-party legal workflow.</span></h2><p>Enterprise protection applied consistently across every active matter, outside vendor portal, document export, and financial approval.</p></div>
       <div class="control-grid">
         <article><span class="control-number">01 · DATA ISOLATION</span><h3>Strict matter and vendor boundaries</h3><p>Confidential legal narratives, documents, and rate agreements are strictly isolated at the database level. Outside counsel and legal vendors only see the specific matters they are authorized to access, so privileged data never crosses matters or clients.</p></article>
-        <article><span class="control-number">02 · ACCESS CONTROL</span><h3>Segregated in-house and vendor environments</h3><p>Your in-house team accesses the system through corporate Single Sign-On (SAML/OIDC) with role-based access control (RBAC) and enterprise governance policies. Outside counsel and legal vendors collaborate through restricted vendor portals, keeping legal discussions, internal notes, and peer billing confidential.</p></article>
+        <article><span class="control-number">02 · ACCESS CONTROL</span><h3>Segregated in-house and vendor environments</h3><p>Your in-house team accesses the system through corporate Single Sign-On (SSO via SAML/OIDC) with role-based access control (RBAC) and enterprise governance policies. Outside counsel and legal vendors collaborate through restricted vendor portals, keeping legal discussions, internal notes, and peer billing confidential.</p></article>
         <article><span class="control-number">03 · GOVERNANCE &amp; AUDIT</span><h3>Permanent audit trails</h3><p>Every rate change, line-item adjustment, approval, and workflow status is permanently recorded with user attribution and precise timestamps. Reconstruct complete matter and billing history for internal reviews, outside audits, or financial compliance.</p></article>
         <article><span class="control-number">04 · FINANCIAL INTEGRITY</span><h3>Exact decimal financial records</h3><p>Automated line-item reductions, rate-card enforcement, tax allocations, and multi-currency conversions are recorded as exact decimal amounts, rounded to the cent. Every approved dollar reconciles cleanly before an invoice is exported to accounts payable.</p></article>
       </div>
     </section>
 
-    <section class="section subpage-band">
+    <section class="section subpage-band pad-t-sm pad-b-sm">
       <div class="section-heading centered"><p class="eyebrow">Protection at every layer</p><h2>How every action <span class="tone">is verified and logged.</span></h2></div>
       <ol class="architecture-flow" aria-label="Security control flow">
         <li><span class="flow-num">01</span><h3>Corporate SSO</h3><p>Authenticates in-house legal teams via corporate SSO and outside counsel and legal vendors through isolated, role-specific accounts.</p></li>
@@ -134,16 +134,16 @@
       </ol>
     </section>
 
-    <section class="section">
+    <section class="section pad-t-sm pad-b-sm">
       <div class="assurance-panel"><div><p class="eyebrow">Assurance without badge theater</p><h2>We will claim certifications <span class="tone">when they are earned.</span></h2></div><p>The product is not currently represented as SOC 2 certified. As a startup, we are prioritizing customer-relevant controls, evidence collection, and a staged assurance roadmap rather than displaying unearned badges. Control narratives, deployment architecture, and the certification roadmap are shared during diligence.</p></div>
     </section>
 
-    <section class="section faq-section" aria-labelledby="faq-title">
+    <section class="section faq-section pad-t-sm pad-b-sm" aria-labelledby="faq-title">
       <div class="section-heading"><p class="eyebrow">Specs &amp; FAQ</p><h2 id="faq-title">Security questions, <span class="tone">answered plainly.</span></h2></div>
       <div class="faq-list">
         <article class="faq-item"><h3>How does The eBilling Company isolate matters and outside counsel data?</h3><p>Database-enforced tenant and matter boundaries separate internal teams, segregated vendor portals, and financial records—paired with corporate SSO, role-based permission checks, and permanent audit logs. Technical architecture details are shared during security diligence.</p></article>
         <article class="faq-item"><h3>What authentication and audit controls exist?</h3><p>Corporate SSO for in-house teams, separate accounts for outside counsel and legal vendors, role-based access control (RBAC) with financial approval thresholds, and permanent, timestamped audit logs.</p></article>
-        <article class="faq-item"><h3>Is The eBilling Company SOC 2 certified?</h3><p>No. The eBilling Company is not currently SOC 2 certified; control narratives, deployment architecture, and the certification roadmap are shared during diligence.</p></article>
+        <article class="faq-item"><h3>How is data encrypted in transit and at rest?</h3><p>All matter narratives, documents, and billing records are encrypted in transit (TLS) and at rest, with isolated tenant storage. Full infrastructure, hosting, and encryption specifications are shared during security diligence.</p></article>
         <article class="faq-item"><h3>How is AI invoice review governed, and how is privileged matter data protected?</h3><p>AI-assisted review flags guideline exceptions and proposes line-item adjustments, and a person approves every change before it applies. Privileged matter narratives and billing records remain isolated within your tenant boundaries, and full AI data-handling and retention details are shared during security diligence. Customer matter and billing data is never used to train foundation models.</p></article>
       </div>
     </section>
