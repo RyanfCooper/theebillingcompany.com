@@ -1416,3 +1416,6 @@ body { overflow-x: clip; }
 /* Section rhythm: halve one side of a section gap (reused on /sandbox, /compare, /resources). */
 .section.pad-t-sm { padding-top: clamp(2.25rem, 4.5vw, 4rem); }
 .section.pad-b-sm { padding-bottom: clamp(2.25rem, 4.5vw, 4rem); }
+
+/* Weston 12/29 Part 9: /sandbox. The cream card band closes just under the grid. */
+.section.pad-b-xs { padding-bottom: clamp(1.75rem, 3.5vw, 2.75rem); }
