@@ -1257,7 +1257,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .metric-grid article h3 { line-height: 1.25; }
 /* Weston 12/28 Parts 5-6: /resources hero sits closer to the guides; guide cards use the editorial hairline. */
 .page-hero.resource-hero { padding-bottom: clamp(1.75rem, 3vw, 2.5rem); }
-.resource-hero + .section { padding-top: clamp(2.5rem, 4vw, 3.5rem); }
 .resource-card { border-color: var(--line-strong, var(--line)); box-shadow: none; }
 .resource-card:hover { box-shadow: none; border-color: rgba(15, 26, 22, 0.32); }
 /* Weston 12/28 Part 7: /compare fit cards share the editorial hairline. */
@@ -1409,3 +1408,25 @@ body { overflow-x: clip; }
 .roles-section { padding-bottom: clamp(2.25rem, 4vw, 3.25rem); }
 .roles-section + .faq-section { padding-top: clamp(1.5rem, 3vw, 2.5rem); }
 .roles-section .grid-cta { margin-top: 1.75rem; }
+
+/* Weston 12/29 Part 8: /security whitespace tightening. */
+/* Shared closing band ("Private preview. By request."): tighter internal padding on every page. */
+.section.sandbox-preview { padding-block: clamp(2.5rem, 5vw, 3.5rem); }
+/* Section rhythm: halve one side of a section gap (reused on /sandbox, /compare, /resources). */
+.section.pad-t-sm { padding-top: clamp(2.25rem, 4.5vw, 4rem); }
+.section.pad-b-sm { padding-bottom: clamp(2.25rem, 4.5vw, 4rem); }
+
+/* Weston 12/29 Part 9: /sandbox. The cream card band closes just under the grid. */
+.section.pad-b-xs { padding-bottom: clamp(1.75rem, 3.5vw, 2.75rem); }
+
+/* Weston 12/29 Part 11: /resources. No section header: the grid sits right under the hero
+   (top row above the fold at 1280x800 and 1440x900). Card eyebrows are stage-tinted pills. */
+.resource-grid:first-child { margin-top: 0; }
+.resource-grid > .resource-card:nth-child(1) { --st: var(--st4); --st-ink: var(--st4-ink); --st-tint: var(--st4-tint); }
+.resource-grid > .resource-card:nth-child(2) { --st: var(--st5); --st-ink: var(--st5-ink); --st-tint: var(--st5-tint); --st-dot: var(--gold); }
+.resource-grid > .resource-card:nth-child(3) { --st: var(--st3); --st-ink: var(--st3-ink); --st-tint: var(--st3-tint); }
+.resource-grid > .resource-card:nth-child(4) { --st: var(--st1); --st-ink: var(--st1-ink); --st-tint: var(--st1-tint); }
+.resource-card .card-label { align-self: flex-start; padding: 0.3rem 0.6rem; font-size: 0.72rem; display: inline-flex; align-items: center; gap: 0.45rem; color: var(--st-ink, var(--green-ink)); background: var(--st-tint, transparent); border-radius: 6px; }
+.resource-card .card-label::before { content: ''; width: 7px; height: 7px; border-radius: 2px; background: var(--st-dot, var(--st, var(--gold))); }
+.page-hero.resource-hero { padding-top: clamp(1.75rem, 3vw, 2.75rem); }
+.resource-hero + .section { padding-top: clamp(1.5rem, 2.5vw, 2.25rem); }
