@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>LEDES Invoice Validation Guide — 1998B/XML &amp; rate-card checks | The eBilling Company</title>
+  <title>LEDES Invoice Validation Guide: Rate-Card &amp; Billing Checks | The eBilling Company</title>
   <meta name="description" content="Validate LEDES 1998B and XML invoices before approval: line-item format, rate-card, guideline, and budget checks, and where human review still matters." />
   <link rel="canonical" href="https://theebillingcompany.com/resources/ledes-invoice-validation-guide" />
   <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt">
@@ -16,7 +16,7 @@
   <meta name="theme-color" content="#f7f5ef" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="The eBilling Company" />
-  <meta property="og:title" content="LEDES Invoice Validation Guide — 1998B/XML &amp; rate-card checks | The eBilling Company" />
+  <meta property="og:title" content="LEDES Invoice Validation Guide: Rate-Card &amp; Billing Checks | The eBilling Company" />
   <meta property="og:description" content="Validate LEDES 1998B and XML invoices before approval: line-item format, rate-card, guideline, and budget checks, and where human review still matters." />
   <meta property="og:url" content="https://theebillingcompany.com/resources/ledes-invoice-validation-guide" />
   <meta property="og:image" content="https://theebillingcompany.com/social-card.png" />
@@ -35,7 +35,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "@id": "https://theebillingcompany.com/resources/ledes-invoice-validation-guide#article",
-    "headline": "LEDES Invoice Validation Guide — 1998B/XML & rate-card checks",
+    "headline": "LEDES Invoice Validation Guide: Rate-Card & Billing Checks",
     "description": "Validate LEDES 1998B and XML invoices before approval: line-item format, rate-card, guideline, and budget checks, and where human review still matters.",
     "url": "https://theebillingcompany.com/resources/ledes-invoice-validation-guide",
     "mainEntityOfPage": "https://theebillingcompany.com/resources/ledes-invoice-validation-guide",
@@ -70,21 +70,23 @@
       <header class="guide-head">
         <p class="breadcrumb"><a href="/">Home</a> / <a href="/resources">Resources</a> / LEDES Invoice Validation</p>
         <p class="eyebrow">Invoice review</p>
-        <h1>LEDES Invoice Validation Guide <span class="tone">— 1998B/XML &amp; rate-card checks</span></h1>
-        <p class="guide-lead">Effective LEDES invoice validation catches formatting, rate, and guideline errors before outside counsel and legal vendor invoices enter approval queues—pairing automated billing rules with AI-assisted review for context-dependent exceptions. In The eBilling System, line-item validation is built specifically for corporate legal spend management rather than law-firm WIP tracking.</p>
+        <h1>LEDES Invoice Validation Guide: <span class="tone">Rate-Card &amp; Billing Checks</span></h1>
+        <p class="guide-lead">LEDES invoice validation checks outside counsel and legal vendor invoices for format errors, rate-card variances, and billing guideline violations before they enter approval queues. Pairing automated rules with AI-assisted review catches both strict policy breaches and context-dependent exceptions. In The eBilling System, line-item validation is built specifically for corporate legal spend management rather than law-firm WIP tracking.</p>
       </header>
       <div class="guide-layout">
         <div class="guide-body">
         <h2 id="line-item-checks">What should LEDES line-item validation check?</h2>
         <ul class="guide-list">
-          <li><strong>Format, schema &amp; UTBMS code integrity:</strong> Verify <a href="https://ledes.org/">LEDES</a> 1998B, 1998BI, and XML 2.0/2.1 structure, required invoice and currency codes, and valid UTBMS task, activity, and expense codes (e.g., Litigation L100–L530, Activity A101–A111, and Expense E100 series) before intake—while flagging duplicate invoices and duplicate line items.</li>
-          <li><strong>Date-of-service rate-card alignment (LINE_ITEM_DATE):</strong> Cross-check billed timekeepers and hourly rates against the approved matter or office rate window in effect on each line item’s actual date of service (LINE_ITEM_DATE)—catching late-submitted prior-year work billed at new-year rates.</li>
+          <li><strong>Format, schema &amp; UTBMS code integrity:</strong> Verify <a href="https://ledes.org/">LEDES</a> 1998B, 1998BI, and XML 2.0/2.1 structure, required invoice and currency codes, and valid UTBMS task, activity, and expense codes (e.g., Litigation L100–L530, Activity A101–A111, and Expense E100 series) before intake, and flag duplicate invoices and duplicate line items.</li>
+          <li><strong>Date-of-service rate-card alignment:</strong> Cross-check billed timekeepers and hourly rates against the approved matter or office rate card in effect on the date of service, catching prior-year work billed at new-year rates.</li>
           <li><strong>Guideline exceptions:</strong> Flag block billing, vague narratives, excessive daily hours, duplicate charges, and unapproved timekeepers at the line-item level.</li>
-          <li><strong>Budget &amp; PO guardrails:</strong> Compare incoming totals against the approved matter budget (built by phase, by period, or for the life of the matter) and open PO balances.</li>
+          <li><strong>Budget &amp; accounting allocation guardrails:</strong> Compare incoming totals against the approved matter budget (by phase, period, or life of matter) and verify GL, entity, and cost-center allocations before invoices move to Accounts Payable.</li>
         </ul>
         <h2 id="automated-rule-limits">Where do automated billing rules fall short?</h2>
         <p>Automated checks struggle with strategic litigation choices, negotiated fee caps, and multi-party settlement adjustments. Use automated rules for clear policy violations and AI-assisted review for nuanced line-item reductions, preserving a permanent audit trail of every approval and adjustment.</p>
-        <p class="guide-callout">See how The eBilling System reviews electronic invoices against rate cards, billing guidelines, and budgets on the <a href="/system#legal-ebilling">System page</a>.</p>
+        <h2 id="failed-validation">What happens when a LEDES invoice fails validation?</h2>
+        <p>Formatting problems and missing or invalid UTBMS codes go back to the vendor, who fixes and resubmits the invoice in the vendor portal before an in-house reviewer ever sees the bill. Nuanced billing guideline flags route to a human reviewer, who accepts or declines each proposed adjustment, and nothing changes until they accept.</p>
+        <p class="guide-callout">See how The eBilling System reviews electronic invoices against rate cards, billing guidelines, and budgets on the <a href="/system#legal-ebilling">System page</a>, and pair this guide with the <a href="/resources/outside-counsel-guidelines-checklist">Outside Counsel Guidelines (OCG) Checklist</a>.</p>
         </div>
         <aside class="guide-aside" aria-label="About this guide">
           <div class="page-summary"><strong>In The eBilling System</strong><ul><li>Reads LEDES 1998B, 1998BI, and XML 2.0/2.1</li><li>Billing rules warn, adjust, or reject a line item</li><li>AI proposes adjustments; a person approves each one</li></ul></div>
