@@ -771,7 +771,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   position: relative;
   max-width: none;
   margin: 0;
-  padding: clamp(2.5rem, 4.5vw, 3.75rem) 1.25rem 0;
+  /* No eyebrow above the H1 (Weston 1/2), so the top pad carries the balance. */
+  padding: clamp(2.5rem, 6vw, 5rem) 1.25rem 0;
   overflow: hidden;
   text-align: center;
   background: var(--green);
@@ -874,7 +875,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .mc-list .dot.gold { background: var(--gold); }
 .strip .firm-proof { width: min(100%, 380px); box-shadow: none; border: 1px solid var(--line-strong); border-radius: 14px; }
 
-/* Sandbox band + booklet. The eyebrow takes its own row so the headline and
+/* Sandbox band. The eyebrow takes its own row so the headline and
    the copy beside it share one top edge on every page. */
 .sandbox-preview {
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
@@ -885,21 +886,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     linear-gradient(90deg, rgba(15, 26, 22, 0.05) 1px, transparent 1px) 0 0 / 28px 28px,
     var(--gold);
 }
-.booklet {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  text-decoration: none;
-  border-radius: 14px;
-  border: 1px solid var(--line-strong);
-  transition: border-color 0.2s ease;
-}
-.bk-cover { flex: 1 1 auto; padding: 1.2rem; display: flex; flex-direction: column; justify-content: space-between; background: var(--green); }
-.bk-kicker { color: var(--gold-2); font: 500 0.62rem/1 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; }
-.bk-body { flex: 0 0 auto; padding: 1.1rem 1.2rem; display: flex; flex-direction: column; justify-content: space-between; background: var(--card); border-top: 1px solid var(--line); }
-.bk-title { color: var(--green); font-size: 1.35rem; font-weight: 500; line-height: 1.1; letter-spacing: -0.025em; }
-
 .sandbox-preview h2 { font-size: clamp(2.2rem, 3.8vw, 3.3rem); }
 .sandbox-preview > .eyebrow { grid-column: 1 / -1; margin-bottom: 1.4rem; }
 .sandbox-preview p:not(.eyebrow) { padding-top: 0.2rem; }
@@ -910,7 +896,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .chapter-nav { display: none; }
   .chapter-list { border-left: 0; }
   .ghost-card { display: none; }
-  .booklet { display: none; }
 }
 @media (max-width: 720px) {
   .sandbox-preview { grid-template-columns: 1fr; row-gap: 1.2rem; }
@@ -1045,11 +1030,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .sec-grid p { margin: 0; color: rgba(229, 238, 231, 0.66); font-size: 0.95rem; }
 
 /* Invite. */
-.invite { max-width: var(--max); margin: 0 auto; padding: clamp(3.5rem, 7vw, 5.5rem) 1.25rem 0; display: grid; grid-template-columns: auto 1fr; align-items: center; gap: clamp(3rem, 8vw, 7rem); }
-.invite h2 { font-size: clamp(2.2rem, 4.4vw, 3.6rem); }
-.invite .eyebrow svg { color: var(--green-ink); }
-.invite .eyebrow::before { display: none; }
-.invite .btn-outline { color: var(--ink); background: transparent; border: 1px solid var(--line-strong); }
 .contact-copy h2 { font-size: clamp(2.1rem, 3.3vw, 2.9rem); }
 
 /* Scroll reveals (only when JS is on). */
@@ -1058,9 +1038,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .js .sec-grid .reveal:nth-child(2) { transition-delay: 0.12s; }
 .js .sec-grid .reveal:nth-child(3) { transition-delay: 0.24s; }
 
-@media (max-width: 1000px) {
-  .invite .booklet { display: flex; margin: 0 auto; }
-}
 @media (max-width: 800px) {
   .story-track { grid-template-columns: 1fr; gap: 0.9rem; max-width: 26rem; margin: 0 auto; }
   .story-rail, .st-label { display: none; }
@@ -1308,17 +1285,13 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .fi-total { padding-top: 0.7rem; display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--line); font-size: 0.9rem; font-weight: 600; }
 .fi-total b { font: 500 0.88rem/1.4 var(--mono); }
 .fi-note { margin: -0.55rem 0 0; color: var(--muted); font-size: 0.72rem; text-align: right; }
-.sec-head p { max-width: 40rem; margin: 1rem 0 0; color: rgba(229, 238, 231, 0.72); font-size: 1.05rem; }
-.booklet:hover { border-color: var(--green-3); }
+.sec-head p:not(.eyebrow) { max-width: 40rem; margin: 1rem 0 0; color: rgba(229, 238, 231, 0.72); font-size: 1.05rem; }
 .site-foot { padding-block: 2.2rem; }
 .site-foot .brand { font-size: 0.95rem; }
 .site-foot .brand-mark { width: 24px; height: 24px; }
 .site-foot > div:first-child > p { margin-top: 0.55rem; }
 
 /* Weston 12/29 Part 1 follow-up: subtle sample-data cue on homepage previews */
-.strip-cell:has(> .sample-cue) { flex-direction: column; }
-.sample-cue { align-self: stretch; margin: 0 0 0.45rem; font-family: var(--mono, ui-monospace, monospace); font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); text-align: right; }
-.sample-cue.on-dark { margin: 0.7rem 0 0; text-align: center; color: rgba(255, 255, 255, 0.5); }
 
 /* Weston 12/29 Part 2: hero strip framing, stage color pass, walkthrough/sandbox balance. */
 /* Right-edge backstop only: no element should overflow (checked 320-1600px); clip, not hidden, so sticky still works. */
@@ -1377,22 +1350,11 @@ body { overflow-x: clip; }
 .hb-delta.up::before { content: '▲'; color: var(--alert); }
 .hb-delta.down::before { content: '▼'; color: var(--green-3); }
 
-/* Walkthrough: the private-preview card sits on the 12-column grid beside the copy. */
-.invite { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(1rem, 2vw, 1.5rem); align-items: stretch; }
-.invite .booklet { grid-column: 1 / span 4; min-height: 15.5rem; }
-.invite-copy { grid-column: 6 / -1; align-self: center; }
-.invite .bk-cover { box-shadow: inset 0 -1px 0 color-mix(in srgb, var(--gold) 70%, transparent); }
-.invite .hero-cta { margin-top: 1.6rem; }
 /* Sandbox form: left column tightened; form card top meets the eyebrow. */
 .contact-copy .eyebrow { margin-bottom: 1rem; }
 .contact-copy > p:not(.eyebrow):not(.contact-email) { margin: 1rem 0 0; }
 .form-note { margin-top: -0.45rem; }
 @media (min-width: 1001px) { .contact-form { margin-top: 0.45rem; } }
-@media (max-width: 1000px) {
-  .invite { grid-template-columns: minmax(0, 1fr); row-gap: 2rem; }
-  .invite .booklet, .invite-copy { grid-column: 1 / -1; }
-  .invite .booklet { width: min(100%, 22rem); min-height: 14rem; }
-}
 
 /* Weston 12/29 Part 3: /system copy tightening and homepage parity. */
 .feature-row:nth-child(1), .feature-row:nth-child(7) { --st: var(--st1); --st-ink: var(--st1-ink); --st-tint: var(--st1-tint); }
